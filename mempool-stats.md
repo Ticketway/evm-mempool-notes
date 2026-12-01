@@ -6,3 +6,4 @@
 - [2026-11-16 23:47 UTC] Pending Tx Queue: 350 | Inclusion Rate: 99%
 - [2026-11-20 22:16 UTC] Pending Tx Queue: 444 | Inclusion Rate: 99%
 - [2026-11-24 02:20 UTC] Pending Tx Queue: 333 | Inclusion Rate: 99%
+- [2026-12-01 05:55 UTC] Pending Tx Queue: 307 | Inclusion Rate: 99%
